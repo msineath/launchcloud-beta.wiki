@@ -1,0 +1,1 @@
+![Database Schema](https://raw.githubusercontent.com/msineath/launchcloud-beta/master/Database%20Schema.png)
