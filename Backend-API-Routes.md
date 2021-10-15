@@ -2,7 +2,7 @@
 # Album Comments
 
 ## /api/albumComments/
-Accepts a get request that returns all album comments in the database.
+* Accepts a get request that returns all album comments in the database.
 
 ## /api/albumComments/add/:albumId
 ### Accepts a post request to add a new album comment to the database based upon the album's ID.
